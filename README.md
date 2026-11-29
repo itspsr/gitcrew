@@ -1,5 +1,7 @@
 # GitCrew
 
+[Project overview](https://itspsr.github.io/work/gitcrew.html)
+
 <img src="logo.svg" width="88" height="88" alt="GitCrew logo">
 
 ![GitCrew workflow](workflow.svg)
