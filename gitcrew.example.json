@@ -1,0 +1,6 @@
+{
+  "run": ["npm", "run", "build"],
+  "test": ["npm", "test"],
+  "deploy": ["node", "scripts/deploy.js"],
+  "health_url": "https://app.example.com/health"
+}
