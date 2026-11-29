@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title">
+<title id="title">Sample terminal output from a successful GitCrew release</title>
+<rect x="1" y="1" width="898" height="338" rx="18" fill="#101a23" stroke="#426b60" stroke-width="2"/>
+<path d="M2 54h896" stroke="#426b60"/>
+<circle cx="30" cy="28" r="5" fill="#f2a6a6"/><circle cx="48" cy="28" r="5" fill="#f4d29b"/><circle cx="66" cy="28" r="5" fill="#b0f3ce"/>
+<g font-family="monospace" font-size="21">
+<text x="36" y="105" fill="#f6faf8">$ gitcrew release --repo . --branch main</text>
+<g fill="#b0f3ce">
+<text x="36" y="151">[RunAgent] Passed</text>
+<text x="36" y="185">[TestAgent] Passed</text>
+<text x="36" y="219">[PushAgent] Passed</text>
+<text x="36" y="253">[DeployAgent] Passed</text>
+<text x="36" y="287">[VerifyAgent] Passed</text>
+</g></g></svg>

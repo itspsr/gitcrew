@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+<title id="title">GitCrew logo</title>
+<rect x="4" y="4" width="152" height="152" rx="36" fill="#101a23" stroke="#426b60" stroke-width="3"/>
+<path d="M45 112V55m0 57c0-30 57-14 57-49V45m0 33h17" fill="none" stroke="#b0f3ce" stroke-width="7" stroke-linecap="round"/>
+<g fill="#101a23" stroke="#b0f3ce" stroke-width="6"><circle cx="45" cy="49" r="9"/><circle cx="45" cy="112" r="9"/><circle cx="102" cy="44" r="9"/><circle cx="119" cy="78" r="9"/><circle cx="103" cy="110" r="9"/></g>
+</svg>
