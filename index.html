@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GitCrew is a free, MIT-licensed CLI with five agents for building, testing, pushing, deploying, and verifying Git projects.">
+<title>GitCrew — Five agents for Git releases</title>
+<style>
+:root{color-scheme:dark;background:#101a23;color:#f6faf8;font:17px/1.6 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0}main,nav,footer{width:min(100% - 2rem,65rem);margin:auto}nav{padding:1.25rem 0;display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid #426b60}a{color:#b0f3ce}a:hover{text-decoration:none}header{padding:clamp(2rem,8vw,6rem) 0 2.5rem}h1{font-size:clamp(2.8rem,7vw,5.4rem);line-height:1.04;letter-spacing:-.06em;margin:.1em 0 .3em;max-width:15ch}p{max-width:60ch;color:#c4d9d2}header p{font-size:1.2rem}.button{display:inline-block;background:#b0f3ce;color:#101a23;padding:.65rem 1.1rem;border-radius:8px;font-weight:700;text-decoration:none;margin:.65rem .8rem 0 0}img{width:100%;height:auto;border:1px solid #426b60;border-radius:16px}section{padding:1.2rem 0 2rem}pre{background:#192d32;border-radius:10px;padding:1rem;overflow:auto;color:#b0f3ce}footer{border-top:1px solid #426b60;padding:1.4rem 0 2.4rem}
+</style>
+</head>
+<body>
+<nav><strong>GitCrew</strong><a href="https://github.com/itspsr/gitcrew">View source on GitHub</a></nav>
+<main>
+<header><h1>Five agents for your Git release</h1><p>Build, test, push, deploy, and verify a Git project with one CLI. Free and open source under the MIT License.</p><a class="button" href="https://github.com/itspsr/gitcrew/releases">Download GitCrew</a><a href="https://github.com/itspsr/gitcrew#use-it">Read the docs</a></header>
+<img src="workflow.svg" width="1000" height="270" alt="Release steps in order: Run, Test, Push, Deploy, Verify.">
+<section><h2>Run your first check</h2><p>Clone GitCrew, copy its example configuration into your repository as <code>gitcrew.json</code>, and configure your build and test commands. Requires Python 3.9+ and Git.</p><pre><code>python /path/to/gitcrew.py check --repo .</code></pre><p>Release mode stops on a failed stage. The Verify agent confirms the live health endpoint reports the commit that passed testing.</p></section>
+</main>
+<footer><a href="https://github.com/itspsr/gitcrew/blob/main/LICENSE">MIT License</a></footer>
+</body>
+</html>

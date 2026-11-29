@@ -1,5 +1,9 @@
 # GitCrew
 
+![GitCrew workflow](workflow.svg)
+
+[Project website](https://itspsr.github.io/gitcrew/) · [Releases](https://github.com/itspsr/gitcrew/releases)
+
 GitCrew is a Python CLI for running, testing, pushing, deploying, and verifying a Git project. It has five dedicated agents and requires Python 3.9+ and Git. The CLI has no third-party Python dependencies.
 
 | Agent | Responsibility |

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title">
+<title id="title">GitCrew release workflow: Run, Test, Push, Deploy, Verify</title>
+<rect width="1000" height="270" rx="24" fill="#101a23"/>
+<g font-family="system-ui,sans-serif">
+<text x="42" y="63" font-size="32" font-weight="700" fill="#f6faf8">GitCrew release workflow</text>
+<text x="42" y="100" font-size="19" fill="#b7cbc4">From a local build to the commit running in production</text>
+<g fill="#192d32" stroke="#426b60">
+<rect x="42" y="142" width="156" height="75" rx="12"/><rect x="232" y="142" width="156" height="75" rx="12"/><rect x="422" y="142" width="156" height="75" rx="12"/><rect x="612" y="142" width="156" height="75" rx="12"/><rect x="802" y="142" width="156" height="75" rx="12"/>
+</g>
+<g fill="#b0f3ce" text-anchor="middle" font-size="23" font-weight="650">
+<text x="120" y="187">Run</text><text x="310" y="187">Test</text><text x="500" y="187">Push</text><text x="690" y="187">Deploy</text><text x="880" y="187">Verify</text>
+</g>
+<g fill="#85ae9e" text-anchor="middle" font-size="20">
+<text x="215" y="187">→</text><text x="405" y="187">→</text><text x="595" y="187">→</text><text x="785" y="187">→</text>
+</g>
+</g>
+</svg>
